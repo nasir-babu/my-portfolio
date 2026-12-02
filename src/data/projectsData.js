@@ -302,53 +302,10 @@ export const projectsData = [
       "Implement secure payment gateway integration like Stripe or SSLCommerz.",
       "Add advanced product filtering and user reviews/ratings system.",
     ],
-  },
+  }, 
+
   {
     id: 4,
-    title: "TaskSync",
-    subtitle: "Modern Task Management Platform with Cloud & Local Sync",
-    description:
-      "TaskSync is a modern task management application designed for smooth productivity tracking. It supports robust Firebase authentication, local storage fallback, cloud synchronization, and dynamic date grouping to keep tasks organized seamlessly across devices.",
-    image:
-      "https://res.cloudinary.com/xhmxwbu4/image/upload/v1791971393/screencapture-sync-task-full-stack-vercel-app-2026-10-14-15_52_32.png",
-    liveUrl: "https://sync-task-full-stack.vercel.app/",
-    githubUrl: "https://github.com/MD-Nasir301/SyncTask-FullStack",
-    tags: ["React", "Firebase", "Tailwind CSS", "Vite", "JavaScript"],
-    techStack: {
-      frontend: ["React 19", "Vite 7", "Tailwind CSS 4", "JavaScript (ES6+)"],
-      backend: ["Firebase Authentication", "Firebase Firestore"],
-      database: ["Firebase Firestore"],
-      tools: [
-        "Firebase Cloud Storage",
-        "Local Storage API",
-        "Vercel",
-        "ESLint",
-      ],
-    },
-    keyFeatures: {
-      user: [
-        "Seamless authentication via Firebase Authentication and Google Sign-In.",
-        "Complete task CRUD operations (Create, Read, Update, Delete) and completion status toggles.",
-        "Dual storage mode with dynamic filtering for local-only, cloud-only, or all tasks.",
-        "Automated and manual sync mechanisms between local browser storage and cloud Firestore.",
-        "Dynamic task grouping based on creation/due dates for enhanced daily planning.",
-      ],
-    },
-    challenges: [
-      "Efficiently managing state while maintaining seamless synchronization between local storage data and cloud Firestore databases.",
-      "Grouping and rendering task items dynamically based on date structures without breaking performance or state consistency.",
-    ],
-    solutions: [
-      "Resolved these issues by thoroughly discussing the core state management and data structure logic with AI tools, gaining a deep understanding of dual-storage sync patterns, and then implementing a robust custom hook (`useTaskManager`) to handle dynamic state updates and date grouping seamlessly.",
-    ],
-    futurePlans: [
-      "Enhance the user interface (UI/UX) with interactive drag-and-drop task reordering.",
-      "Add push notifications and automated email reminders for task deadlines.",
-      "Introduce collaborative workspace features for team task management.",
-    ],
-  },
-  {
-    id: 5,
     title: "Rock Paper Scissors",
     subtitle: "A Classic Browser Game Built with Vanilla JavaScript",
     description:
@@ -392,5 +349,53 @@ export const projectsData = [
       "Add mobile-first layout refinements and more visual feedback for each move.",
       "Offer additional computer difficulty strategies and optional game statistics.",
     ],
+  }, 
+  {
+    id: 5,
+    title: "TaskSync",
+    subtitle: "Modern Task Management Platform with Cloud & Local Sync",
+    description:
+      "TaskSync is a modern task management application designed for smooth productivity tracking. It supports robust Firebase authentication, local storage fallback, cloud synchronization, and dynamic date grouping to keep tasks organized seamlessly across devices.",
+    image:
+      "https://res.cloudinary.com/xhmxwbu4/image/upload/v1791971393/screencapture-sync-task-full-stack-vercel-app-2026-10-14-15_52_32.png",
+    liveUrl: "https://sync-task-full-stack.vercel.app/",
+    githubUrl: "https://github.com/MD-Nasir301/SyncTask-FullStack",
+    tags: ["React", "Firebase", "Tailwind CSS", "Vite", "JavaScript"],
+    techStack: {
+      frontend: ["React 19", "Vite 7", "Tailwind CSS 4", "JavaScript (ES6+)"],
+      backend: ["Firebase Authentication", "Firebase Firestore"],
+      database: ["Firebase Firestore"],
+      tools: [
+        "Firebase Cloud Storage",
+        "Local Storage API",
+        "Vercel",
+        "ESLint",
+      ],
+    },
+    keyFeatures: {
+      user: [
+        "Seamless authentication via Firebase Authentication and Google Sign-In.",
+        "Complete task CRUD operations (Create, Read, Update, Delete) and completion status toggles.",
+        "Dual storage mode with dynamic filtering for local-only, cloud-only, or all tasks.",
+        "Automated and manual sync mechanisms between local browser storage and cloud Firestore.",
+        "Dynamic task grouping based on creation/due dates for enhanced daily planning.",
+      ],
+    },
+    challenges: [
+      "Efficiently managing state while maintaining seamless synchronization between local storage data and cloud Firestore databases.",
+      "Grouping and rendering task items dynamically based on date structures without breaking performance or state consistency.",
+    ],
+    solutions: [
+      "Resolved these issues by thoroughly discussing the core state management and data structure logic with AI tools, gaining a deep understanding of dual-storage sync patterns, and then implementing a robust custom hook (`useTaskManager`) to handle dynamic state updates and date grouping seamlessly.",
+    ],
+    futurePlans: [
+      "Enhance the user interface (UI/UX) with interactive drag-and-drop task reordering.",
+      "Add push notifications and automated email reminders for task deadlines.",
+      "Introduce collaborative workspace features for team task management.",
+    ],
   },
+
+
+  
+ 
 ];
