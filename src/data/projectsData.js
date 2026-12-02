@@ -347,4 +347,50 @@ export const projectsData = [
       "Introduce collaborative workspace features for team task management.",
     ],
   },
+  {
+    id: 5,
+    title: "Rock Paper Scissors",
+    subtitle: "A Classic Browser Game Built with Vanilla JavaScript",
+    description:
+      "A browser-based Rock Paper Scissors game where players compete against the computer, customize match settings, and play in either a relaxed or timed difficulty mode.",
+    image: "https://res.cloudinary.com/xhmxwbu4/image/upload/v1796200880/screencapture-nasir-babu-github-io-rock-paper-scissors-game-2026-2026-12-01-12_54_39.png",
+    liveUrl: "https://nasir-babu.github.io/rock-paper-scissors-game--2026/",
+    githubUrl: "https://github.com/MD-Nasir301/rock-paper-scissors-game--2026",
+    tags: ["HTML5", "CSS3", "JavaScript", "GSAP"],
+    techStack: {
+      frontend: ["HTML5", "CSS3", "Vanilla JavaScript (ES6+)"],
+      backend: [],
+      database: [],
+      tools: [
+        "GSAP 3",
+        "Bootstrap 5 (CDN)",
+        "Font Awesome (CDN)",
+        "Google Fonts",
+        "Browser Audio API",
+      ],
+    },
+    keyFeatures: {
+      user: [
+        "Play Rock, Paper, Scissors against a computer that randomly selects its move.",
+        "Choose Easy mode or Hard mode with a countdown timer.",
+        "Set the match-winning score from 1 to 100 and customize the displayed player name.",
+        "Track round wins, draws, match wins, and total moves.",
+        "Start a new match or reset the game, and toggle background music and sound effects.",
+        "View animated game interactions powered by GSAP.",
+      ],
+    },
+    challenges: [
+      "Keeping round outcomes, match results, settings, and displayed scores in sync across different game states.",
+      "Adding a timed difficulty mode while ensuring the game can be restarted or reset.",
+    ],
+    solutions: [
+      "Implemented the game flow with JavaScript event listeners and focused functions for move selection, scoring, match completion, and reset behavior.",
+      "Used timer controls to manage the Hard mode countdown and GSAP timelines to animate game elements.",
+    ],
+    futurePlans: [
+      "Improve keyboard accessibility and provide clearer accessible feedback for game outcomes.",
+      "Add mobile-first layout refinements and more visual feedback for each move.",
+      "Offer additional computer difficulty strategies and optional game statistics.",
+    ],
+  },
 ];
