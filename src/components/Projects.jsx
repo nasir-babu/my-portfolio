@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import * as Icons from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { projectsData } from '../data/projectsData';
@@ -6,6 +6,9 @@ import { projectsData } from '../data/projectsData';
 export const Projects = () => {
   const [activeProject, setActiveProject] = useState(projectsData[0] || null);
   const [modalProject, setModalProject] = useState(null);
+  
+  // ১. নিচের ডিটেইলস বক্সের জন্য রেফারেন্স তৈরি করা হলো
+  const showcaseRef = useRef(null);
 
   if (!activeProject) return null;
 
@@ -16,6 +19,17 @@ export const Projects = () => {
   const CheckCircle = Icons.CheckCircle || Icons.Check;
   const ChevronLeft = Icons.ChevronLeft;
   const ChevronRight = Icons.ChevronRight;
+
+
+  const handleSelectProject = (project) => {
+    setActiveProject(project);
+    if (showcaseRef.current) {
+      showcaseRef.current.scrollIntoView({ 
+        behavior: 'smooth', 
+        block: 'center' 
+      });
+    }
+  };
 
   // Carousel Handlers for Bottom Big Box
   const handlePrev = () => {
@@ -70,8 +84,9 @@ export const Projects = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
-                onClick={() => setActiveProject(project)}
-                className={`relative aspect-square w-full rounded-2xl overflow-hidden border-2 transition-all duration-300 group text-left ${
+                // ৩. এখানে নতুন ফাংশনটি কল করা হলো
+                onClick={() => handleSelectProject(project)}
+                className={`relative aspect-square w-full rounded-2xl overflow-hidden border-2 transition-all duration-300 group text-left cursor-pointer ${
                   isActive
                     ? "border-cyan-500 dark:border-cyan-400 shadow-[0_0_20px_rgba(6,182,212,0.4)] scale-[1.02]"
                     : "border-slate-300 dark:border-slate-800 opacity-70 hover:opacity-100 hover:border-slate-400 dark:hover:border-slate-600"
@@ -96,12 +111,14 @@ export const Projects = () => {
         </div>
 
         {/* BOTTOM: Main Active Project Showcase Display with Side Arrow Controls */}
+        {/* ৪. এখানে ref={showcaseRef} এবং scroll-mt-24 যুক্ত করা হলো */}
         <motion.div 
+          ref={showcaseRef}
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="relative"
+          className="relative scroll-mt-24"
         >
           
           {/* Left Arrow for Bottom Box */}
